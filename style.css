@@ -1,0 +1,286 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    background-color: white
+    color: black;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    background: linear-gradient(to bottom, #fffdf0, #ffffff);
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    letter-spacing: -1px;
+}
+
+.nav-links {
+    display: flex;
+    background-color: black;
+    padding: 8px 20px;
+    border-radius: 20px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 14px;
+}
+
+.nav-links a.active {
+    text-decoration: underline;
+}
+
+.btn-dark {
+    background-color: black;
+    color: white
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.btn-light {
+    background-color: transparent;
+    color: black;
+    border: 1px solid black;
+    padding: 12px 30px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.hero-section {
+    display: flex;
+    padding: 80px 5%;
+    background: radial-gradient(circle at 50% 120%, #fffbcf, #ffffff 60%);
+    min-height: 70vh;
+    align-items: center;
+}
+
+.hero-left {
+    flex: 2;
+}
+
+.hero-left h1 {
+    font-size: 64px;
+    font-weight: 700;
+    line-height: 1.1;
+    margin-bottom: 40px;
+    max-width: 800px;
+}
+
+.hero-right {
+    flex: 1;
+    padding-left: 40px;
+}
+
+.hero-right p {
+    font-size: 18px;
+    color: #333;
+    line-height: 1.5;
+}
+
+.services-section {
+    padding: 60px 5%;
+}
+
+.section-title {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 50px auto;
+}
+
+.section-title h2 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.section-title p {
+    color: #555;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.card {
+    background-color: #edf4fe;
+    border-radius: 16px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-num {
+    font-size: 14px;
+    color: #444;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #555;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.steps-section {
+    background-color: #d1e4ff;
+    padding: 80px 5%;
+}
+
+.steps-main-title {
+    font-size: 42px;
+    margin-bottom: 60px;
+}
+
+.step-row {
+    display: flex;
+    border-top: 1px solid #9fb9e3;
+    padding: 30px 0;
+}
+
+.step-num {
+    flex: 1;
+    font-size: 14px;
+    font-weight: bold;
+    color: #444;
+}
+
+.step-content {
+    flex: 3;
+}
+
+.step-content h3 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.step-content p {
+    color: #333;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.contact-section {
+    background: radial-gradient(circle at 50% -20%, #fffbc4, #ffffff 70%);
+    padding: 80px 5%;
+    display: flex;
+    justify-content: center;
+}
+
+.contact-box {
+    background-color: #fffde6;
+    border: 1px solid #e6e3be;
+    border-radius: 20px;
+    padding: 40px;
+    width: 100%;
+    max-width: 600px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+}
+
+.contact-box h2 {
+    margin-bottom: 30px;
+    font-size: 24px;
+}
+
+.form-row {
+    display: flex;
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+    flex: 1;
+}
+
+.form-group label {
+    font-size: 14px;
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+
+.form-group input {
+    padding: 12px 15px;
+    border: 1px solid #c9c69d;
+    border-radius: 15px;
+    background-color: #ffffe0;
+    font-size: 14px;
+    outline: none;
+}
+
+.form-group textarea {
+    padding: 12px 15px;
+    border: 1px solid #c9c69d;
+    border-radius: 15px;
+    background-color: #ffffe0;
+    font-size: 14px;
+    outline: none;
+    resize: none;
+}
+
+.form-btn {
+    width: auto;
+    padding: 12px 40px;
+    margin-top: 10px;
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    .hero-section {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 5%;
+    }
+
+    .hero-left h1 {
+        font-size: 36px;
+    }
+
+    .hero-right {
+        padding-left: 0;
+        margin-top: 20px;
+    }
+
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .step-row {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .form-row {
+        flex-direction: column;
+        gap: 0;
+    }
+}
